@@ -1,0 +1,11 @@
+{
+  "parent": "tsurugi:item/tsurugi_blade_base",
+  "overrides": [
+    {
+      "predicate": {
+        "tsurugi:shinkai": 1
+      },
+      "model": "tsurugi:item/tsurugi_blade_shinkai"
+    }
+  ]
+}

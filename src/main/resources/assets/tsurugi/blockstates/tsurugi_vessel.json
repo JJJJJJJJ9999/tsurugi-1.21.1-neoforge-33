@@ -1,0 +1,52 @@
+{
+  "variants": {
+    "soul=false,kind=0": {
+      "model": "tsurugi:block/tsurugi_vessel"
+    },
+    "soul=false,kind=1": {
+      "model": "tsurugi:block/tsurugi_vessel"
+    },
+    "soul=false,kind=2": {
+      "model": "tsurugi:block/tsurugi_vessel"
+    },
+    "soul=false,kind=3": {
+      "model": "tsurugi:block/tsurugi_vessel"
+    },
+    "soul=false,kind=4": {
+      "model": "tsurugi:block/tsurugi_vessel"
+    },
+    "soul=false,kind=5": {
+      "model": "tsurugi:block/tsurugi_vessel"
+    },
+    "soul=false,kind=6": {
+      "model": "tsurugi:block/tsurugi_vessel"
+    },
+    "soul=false,kind=7": {
+      "model": "tsurugi:block/tsurugi_vessel"
+    },
+    "soul=true,kind=0": {
+      "model": "tsurugi:block/tsurugi_vessel_soul"
+    },
+    "soul=true,kind=1": {
+      "model": "tsurugi:block/tsurugi_vessel_soul_shinkai"
+    },
+    "soul=true,kind=2": {
+      "model": "tsurugi:block/tsurugi_vessel_soul"
+    },
+    "soul=true,kind=3": {
+      "model": "tsurugi:block/tsurugi_vessel_soul_shinkai"
+    },
+    "soul=true,kind=4": {
+      "model": "tsurugi:block/tsurugi_vessel_soul"
+    },
+    "soul=true,kind=5": {
+      "model": "tsurugi:block/tsurugi_vessel_soul_shinkai"
+    },
+    "soul=true,kind=6": {
+      "model": "tsurugi:block/tsurugi_vessel_soul"
+    },
+    "soul=true,kind=7": {
+      "model": "tsurugi:block/tsurugi_vessel_soul_shinkai"
+    }
+  }
+}
